@@ -27,7 +27,7 @@ CTRL-02 es un controlador físico con carcasa impresa en 3D que se conecta por U
 | Perilla | Tono (frecuencia) | A1 |
 | Fader | Nivel (volumen) | A0 |
 
-## Cómo funciona
+## Cómo funciona: hardware y tecnologías
 - **Hardware:** Arduino con shield, 2 botones (resistencia pull-up interna) y 2 potenciómetros de 10 bits (0–1023), con 5 V y GND común.
 - **Conexión:** USB serial a 9600 baud, leída desde la página con Web Serial.
 - **Sonido:** Web Audio API, con osciloscopio en vivo.
